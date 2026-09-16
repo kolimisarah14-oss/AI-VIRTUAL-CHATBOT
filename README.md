@@ -67,4 +67,4 @@ Through this project, I learned the basics of:
 
 👩‍💻 Author
 
-Sarah Kolimi
+kolimi sarah
